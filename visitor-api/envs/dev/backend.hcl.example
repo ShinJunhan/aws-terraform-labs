@@ -1,0 +1,8 @@
+# Copy this file to backend.hcl and fill in your values.
+#   cp backend.hcl.example backend.hcl
+#   terraform init -backend-config=backend.hcl
+# backend.hcl is ignored by Git.
+
+bucket = "visitor-api-dev-<suffix from bootstrap output bucket_name>"
+key    = "visitor-api/dev/terraform.tfstate"
+region = "us-east-1"
