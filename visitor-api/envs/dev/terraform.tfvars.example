@@ -1,0 +1,12 @@
+# Copy this file to terraform.tfvars and fill in your values.
+#   cp terraform.tfvars.example terraform.tfvars
+# terraform.tfvars is ignored by Git. Do not commit real values.
+
+environment = "dev"
+
+sites = {
+  example = {
+    origin        = "https://example.com"
+    allowed_paths = ["/"]
+  }
+}
